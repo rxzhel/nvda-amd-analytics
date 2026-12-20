@@ -1,0 +1,11 @@
+run_id,trigger_type,mode,run_status,started_at,finished_at,ticker,step,status,rows_fetched,rows_loaded,rows_rejected,latest_date,message
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,NVDA,extract,SUCCESS,1255.0,,,,start=2021-12-19
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,NVDA,validate,SUCCESS,1255.0,,0.0,,"รับ 1255 แถว ผ่าน 1255 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,NVDA,load,SUCCESS,,1255.0,,2026-12-18,เพิ่มใหม่ 1255 แถว (โหลดย้อนหลังทั้งหมด)
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,NVDA,indicators,SUCCESS,,5993.0,,,
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,NVDA,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,AMD,extract,SUCCESS,1255.0,,,,start=2021-12-19
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,AMD,validate,SUCCESS,1255.0,,0.0,,"รับ 1255 แถว ผ่าน 1255 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,AMD,load,SUCCESS,,1255.0,,2026-12-18,เพิ่มใหม่ 1255 แถว (โหลดย้อนหลังทั้งหมด)
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,AMD,indicators,SUCCESS,,5993.0,,,
+def5dbcd-d6c0-4d20-9cb3-55ff3bd11a23,workflow_dispatch,backfill,RUNNING,2026-12-20 22:45:30.843521+00:00,,AMD,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
