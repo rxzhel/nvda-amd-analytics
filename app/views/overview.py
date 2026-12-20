@@ -21,14 +21,15 @@ last, prev = full.iloc[-1], full.iloc[-2]
 hi52, lo52 = metrics.week52_high_low(full)
 
 st.subheader(f"{ticker} · {last['company_name']}")
-k = st.columns(6)
+k = st.columns(3)
 k[0].metric("ราคาปิดล่าสุด (USD)", c.num(last["close"]), c.pct(last["adj_close"] / prev["adj_close"] - 1),
             help="% เปลี่ยนแปลงรายวันคำนวณจาก Adjusted Close")
-k[1].metric("52W High", c.num(hi52))
-k[2].metric("52W Low", c.num(lo52))
-k[3].metric("ผลตอบแทน YTD", c.pct(metrics.ytd_return(full["adj_close"])))
-k[4].metric("ผลตอบแทนช่วงที่เลือก", c.pct(metrics.cumulative_return(per["adj_close"])))
-k[5].metric("ปริมาณซื้อขายเฉลี่ย (ล้านหุ้น)", f"{per['volume'].mean() / 1e6:,.1f}" if len(per) else "–")
+k[1].metric("52W High (USD)", c.num(hi52))
+k[2].metric("52W Low (USD)", c.num(lo52))
+k = st.columns(3)
+k[0].metric("ผลตอบแทน YTD", c.pct(metrics.ytd_return(full["adj_close"])))
+k[1].metric("ผลตอบแทนช่วงที่เลือก", c.pct(metrics.cumulative_return(per["adj_close"])))
+k[2].metric("ปริมาณซื้อขายเฉลี่ย (ล้านหุ้น)", f"{per['volume'].mean() / 1e6:,.1f}" if len(per) else "–")
 
 fig = go.Figure(go.Scatter(x=per.index, y=per["close"], mode="lines", fill="tozeroy",
                            line=dict(color=c.color(ticker), width=2), name=f"{ticker} ราคาปิด",
