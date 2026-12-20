@@ -25,7 +25,7 @@ permissions:
   contents: write          # commit ไฟล์สำรอง CSV กลับเข้า Repository
 
 concurrency:
-  group: stock-pipeline
+  group: stock-pipeline-v2
   cancel-in-progress: false
 
 jobs:
