@@ -38,10 +38,10 @@ jobs:
       - name: 1. ดึงโค้ดจาก Repository
         uses: actions/checkout@v4
 
-      - name: 2. ติดตั้ง Python 3.11
+      - name: 2. ติดตั้ง Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
           cache: pip
           cache-dependency-path: requirements-pipeline.txt
 
