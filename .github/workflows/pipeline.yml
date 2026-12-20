@@ -72,6 +72,7 @@ jobs:
             echo "ไม่มีข้อมูลสำรองเปลี่ยนแปลง"
           else
             git commit -m "data: backup stock data $(date -u +'%Y-%m-%d')"
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || { git rebase --abort; echo "ข้ามการสำรองรอบนี้"; exit 0; }
             git push
           fi
 
