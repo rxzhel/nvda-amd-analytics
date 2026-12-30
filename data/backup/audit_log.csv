@@ -141,18 +141,35 @@ a60c6caa-8f18-447b-81bf-a9a68fc44e66,workflow_dispatch,daily,FAILED,2026-12-20 2
 8c70b2c6-e563-4816-95bf-55d05051428d,schedule,daily,SUCCESS,2026-12-28 23:05:45.657470+00:00,2026-12-28 23:06:12.407370+00:00,PLTR,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
 8c70b2c6-e563-4816-95bf-55d05051428d,schedule,daily,SUCCESS,2026-12-28 23:05:45.657470+00:00,2026-12-28 23:06:12.407370+00:00,,backup,SUCCESS,,,,,"{'stock_prices.csv': 3780, 'audit_log.csv': 140, 'signals.csv': 0}"
 8c70b2c6-e563-4816-95bf-55d05051428d,schedule,daily,SUCCESS,2026-12-28 23:05:45.657470+00:00,2026-12-28 23:06:12.407370+00:00,,notify,SUCCESS,,,,,
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,NVDA,extract,SUCCESS,7.0,,,,start=2026-12-18
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,NVDA,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,NVDA,load,SUCCESS,,1.0,,2026-12-29,เพิ่มใหม่ 1 แถว
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,NVDA,indicators,SUCCESS,,6023.0,,,
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,NVDA,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,AMD,extract,SUCCESS,7.0,,,,start=2026-12-18
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,AMD,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,AMD,load,SUCCESS,,1.0,,2026-12-29,เพิ่มใหม่ 1 แถว
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,AMD,indicators,SUCCESS,,6023.0,,,
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,AMD,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,PLTR,extract,SUCCESS,7.0,,,,start=2026-12-18
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,PLTR,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,PLTR,load,SUCCESS,,1.0,,2026-12-29,เพิ่มใหม่ 1 แถว
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,PLTR,indicators,SUCCESS,,6023.0,,,
-d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,RUNNING,2026-12-29 22:59:08.219117+00:00,,PLTR,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,NVDA,extract,SUCCESS,7.0,,,,start=2026-12-18
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,NVDA,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,NVDA,load,SUCCESS,,1.0,,2026-12-29,เพิ่มใหม่ 1 แถว
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,NVDA,indicators,SUCCESS,,6023.0,,,
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,NVDA,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,AMD,extract,SUCCESS,7.0,,,,start=2026-12-18
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,AMD,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,AMD,load,SUCCESS,,1.0,,2026-12-29,เพิ่มใหม่ 1 แถว
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,AMD,indicators,SUCCESS,,6023.0,,,
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,AMD,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,PLTR,extract,SUCCESS,7.0,,,,start=2026-12-18
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,PLTR,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,PLTR,load,SUCCESS,,1.0,,2026-12-29,เพิ่มใหม่ 1 แถว
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,PLTR,indicators,SUCCESS,,6023.0,,,
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,PLTR,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,,backup,SUCCESS,,,,,"{'stock_prices.csv': 3783, 'audit_log.csv': 157, 'signals.csv': 0}"
+d8dc230d-e4c7-4e6a-b441-ec6e9beb9f39,schedule,daily,SUCCESS,2026-12-29 22:59:08.219117+00:00,2026-12-29 22:59:32.757147+00:00,,notify,SUCCESS,,,,,
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,NVDA,extract,SUCCESS,7.0,,,,start=2026-12-19
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,NVDA,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,NVDA,load,SUCCESS,,1.0,,2026-12-30,เพิ่มใหม่ 1 แถว
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,NVDA,indicators,SUCCESS,,6028.0,,,
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,NVDA,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,AMD,extract,SUCCESS,7.0,,,,start=2026-12-19
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,AMD,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,AMD,load,SUCCESS,,1.0,,2026-12-30,เพิ่มใหม่ 1 แถว
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,AMD,indicators,SUCCESS,,6028.0,,,
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,AMD,signals,SUCCESS,,0.0,,,ไม่มีสัญญาณใหม่
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,PLTR,extract,SUCCESS,7.0,,,,start=2026-12-19
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,PLTR,validate,SUCCESS,7.0,,0.0,,"รับ 7 แถว ผ่าน 7 แถว (ค่าว่าง 0, ซ้ำ 0, ไม่สมเหตุสมผล 0)"
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,PLTR,load,SUCCESS,,1.0,,2026-12-30,เพิ่มใหม่ 1 แถว
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,PLTR,indicators,SUCCESS,,6028.0,,,
+160f80e0-341b-4032-9e57-2b3a98bd39e1,schedule,daily,RUNNING,2026-12-30 23:25:48.119524+00:00,,PLTR,signals,SUCCESS,,1.0,,,RSI_OVERBOUGHT

@@ -1,1 +1,2 @@
 trade_date,ticker,rule_code,rule_type,value,message,notified_at
+2026-12-30,PLTR,RSI_OVERBOUGHT,THRESHOLD,70.6365356816701,RSI(14) สูงกว่า 70 เข้าเขตซื้อมากเกินไป (Overbought),
